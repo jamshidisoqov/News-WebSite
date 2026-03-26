@@ -1,0 +1,114 @@
+{
+  "technology": [
+    {
+      "source": { "name": "TechWire Daily" },
+      "title": "Open-source framework cuts web bundle sizes by half in early benchmarks",
+      "description": "Engineers behind the new compiler report faster cold starts and smaller gzip output across major browsers, with migration guides expected next month.",
+      "url": "https://example.com/news/tech-framework",
+      "urlToImage": "https://picsum.photos/seed/tech1/800/450",
+      "publishedAt": "2025-03-20T08:15:00Z"
+    },
+    {
+      "source": { "name": "Circuit Review" },
+      "title": "Chip designers eye 2nm pilot lines as supply chains stabilize in Asia",
+      "description": "Analysts say foundries are cautiously expanding capacity while keeping power budgets flat, which could affect consumer laptop pricing next holiday season.",
+      "url": "https://example.com/news/chip-2nm",
+      "urlToImage": "https://picsum.photos/seed/tech2/800/450",
+      "publishedAt": "2025-03-22T14:40:00Z"
+    },
+    {
+      "source": { "name": "DevOps Journal" },
+      "title": "Major cloud outage traced to misconfigured DNS rollout, firms add safeguards",
+      "description": "The incident lasted under ninety minutes but renewed debate over multi-region failover drills and automated rollback policies for edge networks.",
+      "url": "https://example.com/news/dns-outage",
+      "urlToImage": "https://picsum.photos/seed/tech3/800/450",
+      "publishedAt": "2025-03-24T09:05:00Z"
+    },
+    {
+      "source": { "name": "AI Frontier" },
+      "title": "Universities publish joint guidelines for classroom use of coding assistants",
+      "description": "The recommendations stress attribution, testing requirements, and limits on generated prose for graded assignments starting this fall term.",
+      "url": "https://example.com/news/ai-classroom",
+      "urlToImage": "https://picsum.photos/seed/tech4/800/450",
+      "publishedAt": "2025-03-25T11:30:00Z"
+    }
+  ],
+  "cricket": [
+    {
+      "source": { "name": "Pitch Report" },
+      "title": "Domestic league announces revised points table after rain-affected finish",
+      "description": "Officials applied the Duckworth–Lewis method for the abandoned final, sparking discussion among fans about reserve days for knockout matches.",
+      "url": "https://example.com/news/cricket-dls",
+      "urlToImage": "https://picsum.photos/seed/cricket1/800/450",
+      "publishedAt": "2025-03-18T16:20:00Z"
+    },
+    {
+      "source": { "name": "Stadium Echo" },
+      "title": "Young opener credits spin coach after career-best fifty on turning track",
+      "description": "The innings steadied a shaky middle order and kept the series alive ahead of the decider scheduled for the weekend.",
+      "url": "https://example.com/news/cricket-fifty",
+      "urlToImage": "https://picsum.photos/seed/cricket2/800/450",
+      "publishedAt": "2025-03-21T10:00:00Z"
+    },
+    {
+      "source": { "name": "Over Boundary" },
+      "title": "Injury update: pace bowler ruled out of T20 squad, replacement named",
+      "description": "Scans confirmed a minor side strain; selectors opted for a like-for-like swap with an uncapped player from the A team tour.",
+      "url": "https://example.com/news/cricket-injury",
+      "urlToImage": "https://picsum.photos/seed/cricket3/800/450",
+      "publishedAt": "2025-03-23T07:45:00Z"
+    }
+  ],
+  "india": [
+    {
+      "source": { "name": "Metro Herald India" },
+      "title": "Metro expansion Phase II opens two new stations, ridership targets revised",
+      "description": "Commuters welcomed air-conditioned coaches and last-mile shuttle links, though parking at interchange hubs remains a sore point for drivers.",
+      "url": "https://example.com/news/india-metro",
+      "urlToImage": "https://picsum.photos/seed/india1/800/450",
+      "publishedAt": "2025-03-19T05:30:00Z"
+    },
+    {
+      "source": { "name": "Monsoon Watch" },
+      "title": "IMD forecasts near-normal monsoon with regional variation across peninsula",
+      "description": "Farmers in water-stressed districts were advised on crop planning webinars hosted by state agriculture departments this week.",
+      "url": "https://example.com/news/india-monsoon",
+      "urlToImage": "https://picsum.photos/seed/india2/800/450",
+      "publishedAt": "2025-03-22T12:10:00Z"
+    },
+    {
+      "source": { "name": "Capital Notebook" },
+      "title": "Heritage walk season returns with night tours and audio guides in old quarter",
+      "description": "Tourism officials capped group sizes to protect fragile facades while local cafes reported a bump in evening foot traffic.",
+      "url": "https://example.com/news/india-heritage",
+      "urlToImage": "https://picsum.photos/seed/india3/800/450",
+      "publishedAt": "2025-03-24T18:00:00Z"
+    }
+  ],
+  "politics": [
+    {
+      "source": { "name": "Capitol Briefing" },
+      "title": "Committee releases draft report on cross-border data rules for public comment",
+      "description": "Stakeholders have thirty days to submit feedback before lawmakers schedule hearings with industry and civil society panels.",
+      "url": "https://example.com/news/politics-data",
+      "urlToImage": "https://picsum.photos/seed/politics1/800/450",
+      "publishedAt": "2025-03-17T13:25:00Z"
+    },
+    {
+      "source": { "name": "Regional Dispatch" },
+      "title": "Coalition talks continue as smaller parties publish shared infrastructure priorities",
+      "description": "Leaders emphasized rural broadband and flood mitigation, while tax policy differences were left for later working groups.",
+      "url": "https://example.com/news/politics-coalition",
+      "urlToImage": "https://picsum.photos/seed/politics2/800/450",
+      "publishedAt": "2025-03-20T09:50:00Z"
+    },
+    {
+      "source": { "name": "Election Desk" },
+      "title": "Observers note higher early turnout in pilot electronic registration districts",
+      "description": "Election officials pledged additional audits after minor discrepancies were resolved during a dry run last weekend.",
+      "url": "https://example.com/news/politics-turnout",
+      "urlToImage": "https://picsum.photos/seed/politics3/800/450",
+      "publishedAt": "2025-03-25T15:15:00Z"
+    }
+  ]
+}
